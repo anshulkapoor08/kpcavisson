@@ -3,7 +3,7 @@
 
 
     <application
-        android:name=".MyApp"
+
         xmlns:tools="http://schemas.android.com/tools"
         android:allowBackup="true"
         android:debuggable="true"
@@ -22,7 +22,7 @@
 
         <meta-data
             android:name="nvAuthUrl"
-            android:value="http://172.24.0.131:8443/rum/auth"
+            android:value="https://172.24.0.131:8443/rum/auth"
             tools:replace="android:value" />
 
 

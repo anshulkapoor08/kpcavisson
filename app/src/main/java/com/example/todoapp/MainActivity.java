@@ -9,6 +9,8 @@ import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.cavisson.rum.NvAPIApm;
 import com.cavisson.rum.NvCap;
 import com.cavisson.rum.NvAction;
 
@@ -105,13 +107,13 @@ public class MainActivity extends AppCompatActivity implements TodoAdapter.OnTod
             taskProperties.put("Status", "Success");
             taskProperties.put("Timestamp", System.currentTimeMillis());
 
-            NvCap.addNVEvent("TodoAdded", taskProperties);
+            NvCap.addNvEvent("TodoAdded", taskProperties);
         } else {
             // 2. Track a validation error event
             taskProperties.put("ErrorType", "EmptyInput");
             taskProperties.put("Status", "Failed");
 
-            NvCap.addNVEvent("TodoAdditionFailed", taskProperties);
+            NvCap.addNvEvent("TodoAdditionFailed", taskProperties);
         }
 
         /*if (!title.isEmpty()) {
@@ -167,7 +169,7 @@ public class MainActivity extends AppCompatActivity implements TodoAdapter.OnTod
     @Override
     public void onTodoDelete(int id) {
         // Start a granular performance action
-        NvAction deleteAction = NvCap.startAction("DeleteTodoTask", "{\"taskId\":" + id + "}");
+        NvAction deleteAction = NvCap.nvapiApm.startAction("DeleteTodoTask", "{\"taskId\":" + id + "}");
 
         dbHelper.deleteTodo(id);
         loadTodos();
