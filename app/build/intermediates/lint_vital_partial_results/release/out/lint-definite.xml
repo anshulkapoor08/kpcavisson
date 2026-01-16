@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.2" type="incidents">
+
+    <incident
+        id="HardcodedDebugMode"
+        severity="fatal"
+        message="Avoid hardcoding the debug mode; leaving it out allows debug and release builds to automatically assign one">
+        <location
+            file="${:app*release*MAIN*sourceProvider*0*manifest*0}"
+            line="8"
+            column="9"
+            startOffset="226"
+            endLine="8"
+            endColumn="34"
+            endOffset="251"/>
+    </incident>
+
+</incidents>

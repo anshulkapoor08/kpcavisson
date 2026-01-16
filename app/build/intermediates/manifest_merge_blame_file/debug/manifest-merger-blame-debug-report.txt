@@ -1,0 +1,165 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.todoapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+11-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:8:5-81
+11-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:8:22-78
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:9:5-67
+12-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:9:22-64
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:10:5-76
+13-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:10:22-73
+14    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+14-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:11:5-13:47
+14-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:12:9-62
+15    <uses-permission android:name="android.permission.READ_DROPBOX_DATA" />
+15-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:14:5-16:47
+15-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:15:9-60
+16    <uses-permission android:name="android.permission.READ_LOGS" />
+16-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:17:5-68
+16-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:17:22-65
+17    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+17-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:18:5-75
+17-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:18:22-72
+18    <uses-permission android:name="android.permission.WAKE_LOCK" />
+18-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:19:5-68
+18-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:19:22-65
+19    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+19-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:20:5-81
+19-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:20:22-78
+20    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+20-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:21:5-79
+20-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:21:22-76
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:22:5-79
+21-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:22:22-76
+22    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+22-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:23:5-25:47
+22-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:24:9-70
+23
+24    <permission
+24-->[androidx.core:core:1.9.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/b3329962f4aa65c16b5c26083ff650ae/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+25        android:name="com.example.todoapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.9.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/b3329962f4aa65c16b5c26083ff650ae/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.9.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/b3329962f4aa65c16b5c26083ff650ae/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.example.todoapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.9.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/b3329962f4aa65c16b5c26083ff650ae/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.9.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/b3329962f4aa65c16b5c26083ff650ae/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:5:5-28:19
+31        android:name="com.cavisson.app.NvApplication"
+31-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:28:9-54
+32        android:allowBackup="true"
+32-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:7:9-35
+33        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+33-->[androidx.core:core:1.9.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/b3329962f4aa65c16b5c26083ff650ae/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+34        android:debuggable="true"
+34-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:8:9-34
+35        android:enableOnBackInvokedCallback="true"
+35-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:29:9-51
+36        android:extractNativeLibs="true"
+37        android:icon="@mipmap/ic_launcher"
+37-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:9:9-43
+38        android:label="@string/app_name"
+38-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:10:9-41
+39        android:theme="@style/Theme.AppCompat.Light"
+39-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:11:9-53
+40        android:usesCleartextTraffic="true" >
+40-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:30:9-44
+41        <activity
+41-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:13:9-20:20
+42            android:name="com.example.todoapp.MainActivity"
+42-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:14:13-41
+43            android:exported="true" >
+43-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:15:13-36
+44            <intent-filter>
+44-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:16:13-19:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:17:17-69
+45-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:17:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:18:17-77
+47-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:18:27-74
+48            </intent-filter>
+49        </activity>
+50
+51        <meta-data
+51-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:22:9-25:45
+52            android:name="nvAuthUrl"
+52-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:23:13-37
+53            android:value="http://172.24.0.131:8443/rum/auth" />
+53-->/home/team/Desktop/CavDevAnshul/kp-todo-list/app/src/main/AndroidManifest.xml:24:13-62
+54
+55        <!--
+56        0 - disabled
+57        1 - ERROR
+58        2 - WARN
+59        3 - INFO
+60        4 - DEBUG
+61        5 - VERBOSE
+62        -->
+63        <meta-data
+63-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:40:9-42:33
+64            android:name="com.cavisson.logLevel"
+64-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:41:13-49
+65            android:value="3" />
+65-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:42:13-30
+66
+67        <service android:name="com.cavisson.service.NvBackGroundService" />
+67-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:44:9-76
+67-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:44:18-73
+68        <service
+68-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:45:9-48:41
+69            android:name="com.cavisson.service.AndroidCrashService"
+69-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:46:13-68
+70            android:exported="false"
+70-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:47:13-37
+71            android:process=":servce" />
+71-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:48:13-38
+72
+73        <provider
+73-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:54:9-58:39
+74            android:name="com.cavisson.app.appstart.StartupProvider"
+74-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:55:13-69
+75            android:authorities="com.example.todoapp.com.cavisson.app.appstart.StartupProvider"
+75-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:56:13-93
+76            android:exported="false"
+76-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:57:13-37
+77            android:initOrder="100" />
+77-->[nv-android-core-release.aar] /home/team/.gradle/caches/9.0-milestone-1/transforms/ac53e6ee2ceff5883e5c4d4fada8c2d3/transformed/jetified-nv-android-core-release/AndroidManifest.xml:58:13-36
+78        <provider
+78-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+79            android:name="androidx.startup.InitializationProvider"
+79-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+80            android:authorities="com.example.todoapp.androidx-startup"
+80-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+81            android:exported="false" >
+81-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+82            <meta-data
+82-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+83-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+84                android:value="androidx.startup" />
+84-->[androidx.emoji2:emoji2:1.2.0] /home/team/.gradle/caches/9.0-milestone-1/transforms/bfb15ab6fd1793669e378f4db443685a/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/team/.gradle/caches/9.0-milestone-1/transforms/e046b69d08c2dd7d0d68a2f9f917f71b/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+86                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+86-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/team/.gradle/caches/9.0-milestone-1/transforms/e046b69d08c2dd7d0d68a2f9f917f71b/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+87                android:value="androidx.startup" />
+87-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/team/.gradle/caches/9.0-milestone-1/transforms/e046b69d08c2dd7d0d68a2f9f917f71b/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+88        </provider>
+89    </application>
+90
+91</manifest>

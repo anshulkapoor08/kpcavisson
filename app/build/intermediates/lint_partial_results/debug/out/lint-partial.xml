@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.todoapp.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.accent"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="5"
+            column="12"
+            startOffset="151"
+            endLine="5"
+            endColumn="25"
+            endOffset="164"/>
+        <entry
+            name="model"
+            string="attr[selectableItemBackground(R)],color[accent(D),primary_dark(D),primary(D)],drawable[todo_background(U),ic_delete(U)],id[todo_input(U),title(U),add_btn(U),checkbox(U),recycler_view(U),delete_btn(U),stats_text(U)],layout[todo_item(U),activity_main(U)],mipmap[ic_launcher(U)],string[app_name(U)],style[Theme_AppCompat_Light(R)];d^4^0^5;;;"/>
+        <location id="R.color.primary_dark"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="4"
+            column="12"
+            startOffset="104"
+            endLine="4"
+            endColumn="31"
+            endOffset="123"/>
+        <location id="R.color.primary"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="3"
+            column="12"
+            startOffset="62"
+            endLine="3"
+            endColumn="26"
+            endOffset="76"/>
+    </map>
+
+</incidents>
