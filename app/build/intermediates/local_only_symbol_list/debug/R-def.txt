@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color primary
+color primary_dark
+drawable ic_delete
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable todo_background
+id add_btn
+id checkbox
+id delete_btn
+id recycler_view
+id stats_text
+id title
+id todo_input
+layout activity_main
+layout todo_item
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
